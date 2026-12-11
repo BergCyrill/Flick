@@ -10,16 +10,16 @@ runs:
     - uses: go-task/setup-task@a00fbb05ce67b35648be3c78cbc9fd85354c757e # v2.2.0
       with:
         # renovate: datasource=github-releases depName=go-task/task extractVersion=^v(?<version>.+)$
-        version: 3.54.0
+        version: 3.55.0
         repo-token: ${{ github.token }}
-    - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+    - uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
       with:
         # renovate: datasource=github-releases depName=orhun/git-cliff extractVersion=^v(?<version>.+)$
         tool: git-cliff@2.14.2
-    - uses: taiki-e/install-action@cfdb7ed4ccc7c7dce37759eae89dc5674b469b39 # v2.90.3
+    - uses: taiki-e/install-action@6b1983e84476c97f6b18dcdbcd440e2c7b9cb579 # v2.91.0
       with:
         # renovate: datasource=github-releases depName=koalaman/shellcheck extractVersion=^v(?<version>.+)$
-        tool: shellcheck@0.11.0
+        tool: shellcheck@0.12.0
     - name: Install SwiftLint and actionlint, put OpenSSL 3 and Sparkle's tools on PATH
       shell: bash
       run: |
